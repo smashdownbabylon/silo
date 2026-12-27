@@ -18,8 +18,9 @@ loaded.
 ### Folders
 
 - **Samples library.** The `Samples` folder beside the plugin, unless the `samples=` line of `silo_paths.conf` (in
-  the plugin folder) names another folder that exists. Presets name their samples relative to the library: a preset
-  whose samples are not there loads with those groups empty.
+  the plugin folder) names another folder that exists. The one that comes with
+  SILO holds the factory presets' samples. Presets name their samples relative to the library: a preset whose samples are
+  not there loads with those groups empty.
 - **User presets.** The `user=` line of `silo_paths.conf` (shipped: `/nvme/MPC Documents/SILO/User Presets`), or
   `User` in the plugin folder without it. User mod maps go in `Maps/` inside it.
 - **Log.** `silo.log` in the plugin folder.
@@ -122,7 +123,7 @@ are mixed to mono and can be up to 5 minutes long.
 
 - **FACTORY PRESET / USER PRESET:** tap the card to open a list. Turning the knob follows the list; tap a row to load
   it. FACTORY and USER switch lists.
-- **MPC's preset menu:** offers INIT PAD and the factory presets in the plugin folder's `Presets`, if the build has any.
+- **MPC's preset menu:** offers INIT PAD and the 41 factory presets.
 - **SAVE:** opens the keyboard. The name can be 24 characters long; SHIFT switches to lower case. `<` and `>` pick
   the user slot (999 slots). The slot starts at the one the sound came from, otherwise the first free one. SAVE
   stores the preset; an empty name saves as "USER n".

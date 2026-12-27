@@ -13,6 +13,8 @@ ZIG="${ZIG:-$PY -m ziglang}"
 VERSION="${VERSION:?set VERSION, e.g. 0.0.1}"
 [ ! -f local.sh ] || . ./local.sh   # optional, this machine's own: XL_SAMPLES=<the sample library's folder on the XL>
 NAME="helmz.stu - VST - SILO"
+# factory presets: factory/presets with the samples tools/make_factory_samples.py makes, unless there is a presets/ folder of your own
+PRESETS="${PRESETS:-$([ -d presets ] && echo presets || echo factory/presets)}"; export PRESETS
 mkdir -p build/tools build/aarch64
 "$PY" tools/gen_params.py
 "$PY" tools/gen_font.py
@@ -59,7 +61,13 @@ cat > "$PKG/plugin.json" <<JSON
 }
 JSON
 printf '<?xml version="1.0" encoding="utf-8"?>\n<plugincontent version="1.0">\n    <version>%s.%s.%s.0</version>\n    <uiversion>0.1.0.0</uiversion>\n</plugincontent>\n' "$MA" "${MI:-0}" "${PA:-0}" > "$PKG/version.xml"
-mkdir -p "$PKG/Presets"; [ ! -d presets ] || cp presets/*.silo "$PKG/Presets/"   # factory presets, if there are any
+mkdir -p "$PKG/Presets" && cp "$PRESETS"/*.silo "$PKG/Presets/"
+FS=build/factory-samples
+if [ "$PRESETS" = factory/presets ]; then
+  XL_SAMPLES=""   # they are in the package
+  if [ ! -f $FS/.done ] || [ factory/sounds.jsonl -nt $FS/.done ] || [ tools/make_factory_samples.py -nt $FS/.done ]; then rm -rf $FS && "$PY" tools/make_factory_samples.py $FS && touch $FS/.done; fi
+  mkdir -p "$PKG/Samples" && cp -R $FS/* "$PKG/Samples/"
+fi
 # the XL: the sample library (XL_SAMPLES, else the Samples folder beside the plugin); user presets in MPC Documents, outside the plugin folder
 if [ -n "${XL_SAMPLES:-}" ]; then SL="samples=$XL_SAMPLES"; else SL="#samples=/media/<your drive>/SILO Samples"; fi
 printf '# SILO paths (MPC XL). samples: the sample library. user: user presets\n%s\nuser=/nvme/MPC Documents/SILO/User Presets\n' "$SL" > "$PKG/silo_paths.conf"
@@ -69,6 +77,8 @@ cp THIRD_PARTY_NOTICES.txt MANUAL.md "$PKG/"
 # the same plugin for the MPC Sample in Melodee: samples and user presets on its card, the XL's overlay off
 SPKG="build/package-sample/$NAME"
 rm -rf build/package-sample && mkdir -p build/package-sample && cp -R "$PKG" "$SPKG"
+# Melodee runs plug-ins from a copy in memory, so the samples go on the card beside them, not in the plugin folder
+[ ! -d "$SPKG/Samples" ] || { mkdir -p build/package-sample/SILO && mv "$SPKG/Samples" build/package-sample/SILO/; }
 printf '# SILO on the MPC Sample (Melodee). samples: the sample library. user: user presets\nsamples=/media/MPC Sample/Melodee/SILO/Samples\nuser=/media/MPC Sample/Melodee/SILO/User Presets\n' > "$SPKG/silo_paths.conf"
 : > "$SPKG/overlay.off"
 echo "-> $PKG, build/aarch64/silo-arm64.so"

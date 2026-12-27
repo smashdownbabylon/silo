@@ -9,8 +9,9 @@ os.chdir(root)
 P = [json.loads(l) for l in open("spec/params.jsonl") if l.strip() and not l.startswith("#")]
 keys = [p["key"] for p in P]
 # FACTORY PRESET spans INIT PAD (0) and the shipped presets: MPC's PRESET menu then lists exactly those (NPROGRAMS = max + 1)
-# (at least 1, so the parameter keeps a range when a build ships none; presets/ is optional)
-nfac = max(1, len([f for f in os.listdir("presets") if f.endswith(".silo") and not f.startswith(".")]) if os.path.isdir("presets") else 0)
+# (at least 1, so the parameter keeps a range)
+pdir = os.environ.get("PRESETS") or ("presets" if os.path.isdir("presets") else "factory/presets")
+nfac = max(1, len([f for f in os.listdir(pdir) if f.endswith(".silo") and not f.startswith(".")]))
 for p in P:
     if p["key"] == "preset": p["max"] = nfac
 assert len(keys) == len(set(keys)), "duplicate key"

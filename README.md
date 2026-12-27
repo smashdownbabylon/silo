@@ -21,8 +21,8 @@ Everything about playing it is in [MANUAL.md](MANUAL.md).
 ## Status
 
 - **Source only for now:** there is no ready-made download yet; build it as below.
-- **Factory presets are not included.** The author's use samples from a personal library that can't be shared. SILO starts
-  on INIT PAD, and you bring your own samples.
+- **41 factory presets, 95 factory samples.** Every sample is synthesized by `tools/make_factory_samples.py` during the build,
+  so there are no recordings in SILO and no audio files in this repository. They are MIT like the rest: use them in anything.
 - **Tested:** 1.1.3 on the MPC Sample in Melodee, and 1.0.0 on the MPC XL (MPC 3.11). 1.1.3 is not yet checked on the XL.
   Other MPC models are untested.
 
@@ -37,17 +37,18 @@ VERSION=1.1.3 ./build.sh
 ```
 
 This makes `build/package-xl/helmz.stu - VST - SILO/` for the MPC XL and `build/package-sample/helmz.stu - VST - SILO/` for the
-MPC Sample. Any `.silo` files in a `presets/` folder are built in as factory presets.
+MPC Sample. The build also makes the
+factory samples (about 80 MB, under a minute). To build in presets of your own instead, put `.silo` files in a `presets/` folder.
 
 ## Install
 
 - **MPC XL** (MPC OS 3.10.1 or later): turn on **Preferences > Enhancements > External Plugin Support**, copy the
   `package-xl` folder into a folder named `VST2 Plugins` at the root of an MPC drive, and restart MPC.
-- **MPC Sample:** copy the `package-sample` folder into `Melodee/Plugins` on the card.
+- **MPC Sample:** copy the plugin folder in `package-sample` into `Melodee/Plugins` on the card, and the `SILO` folder beside it
+  into `Melodee`.
 
-**Samples:** SILO is silent until it has some. On the XL, put them in a `Samples` folder inside the plugin folder, or name
-another folder on the `samples=` line of `silo_paths.conf`. On the MPC Sample they go in `Melodee/SILO/Samples`. Three files
-in a `Default` folder in there become INIT PAD's sound. Or load any file from the SAMPLES page.
+**Your own samples:** load any file from the SAMPLES page, or add folders to the library: `Samples` in the plugin folder on the
+XL, `Melodee/SILO/Samples` on the MPC Sample.
 
 To update, remove SILO from every track first. Never copy over a `.so` that is loaded.
 
@@ -55,7 +56,7 @@ To update, remove SILO from every track first. Never copy over a `.so` that is l
 
 ```sh
 VERSION=1.1.3 tools/suite.sh             # in an arm64 container; needs Docker
-SAMPLES=<library> tests/sample/run.sh    # the MPC Sample page in a test host, under sanitizers; needs a Default/ with 3+ files
+tests/sample/run.sh                      # the MPC Sample page in a test host, under sanitizers
 tools/render_ui.sh                       # the screen pages as PNGs in build/ui; needs Docker
 ```
 

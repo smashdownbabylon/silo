@@ -93,7 +93,7 @@ int main(int argc, char **argv) {
     while (mpc_engine_changed(e, key, sizeof key) > 0 && nk < 1000) { nk++; saw_pos1 |= !strcmp(key, "pos1"); }
     truth("  the host hears of the changed values (pos1 among them)", nk > 100 && saw_pos1 && mpc_engine_changed(e, key, sizeof key) == 0);
 
-    if (PARAMS[P_PRESET].max >= 2) {   /* a build without factory presets has PRESET 0..1 */
+    if (PARAMS[P_PRESET].max >= 2) {   /* a build with one factory preset has PRESET 0..1 */
     E->set_param(e, "preset", "2"); settle(e);
     truth("PRESET 2 (Second): unknown keys skipped, 'preset' in the file ignored", fabsf(val(e, "pos1") - 0.7f) < 1e-5f && fabsf(val(e, "cut") - 0.4f) < 1e-5f && (int)val(e, "preset") == 2);
     }

@@ -6,7 +6,7 @@ PY="${PY:-$PWD/build/venv/bin/python}"; ZIG="${ZIG:-$PY -m ziglang}"; MPC=third_
 rm -rf "$W" && mkdir -p "$W"
 [ -f build/alike/tone_clean.wav ] || { mkdir -p build/alike; "$PY" tools/make_test_samples.py build/alike; }
 cp build/alike/tone_clean.wav build/alike/perc.wav build/alike/tone.wav "$W/"
-mkdir -p "$W/Presets"; [ ! -d presets ] || cp presets/*.silo "$W/Presets/"   # the factory list (PRESETS page)
+mkdir -p "$W/Presets"; PRESETS="${PRESETS:-$([ -d presets ] && echo presets || echo factory/presets)}"; cp "$PRESETS"/*.silo "$W/Presets/"   # the factory list (PRESETS page)
 mkdir -p "$W/Pads" "$W/Textures" && cp build/alike/perc.wav "$W/Pads/" && cp build/alike/tone.wav "$W/Textures/"   # folders for the sample list
 I="-Isrc -Ibuild -I$MPC -I$MPC/wrapper -Ithird_party -Ithird_party/stb -Ithird_party/dr_libs"
 $ZIG cc -target aarch64-linux-gnu.2.31 -O1 -w -std=gnu11 $I tools/render_ui.c src/silo_core.c src/silo_mod.c src/silo_fx.c src/silo_preset.c src/silo_shapes.c \

@@ -1,0 +1,4 @@
+# host_sim FAIL lines that are by design. One per line: <regex><TAB><reason>. tools/check_hostsim.py fails on any other FAIL line.
+# A summary line ("parameter sweep: N of ...", "state round-trip: N parameter(s) ...") passes only when every line it counts is allowed here.
+# Empty at S0: entries are added with the feature that needs them, each with its reason.
+^param [0-9]+ "USER PRESET": set [0-9.]+ but getParameter returned [0-9.]+$	USER PRESET is a 1..999 slot selector; the wrapper moves whole-number knobs in steps (the XL data wheel), so an absolute value from a host does not land exactly. Nobody automates it.

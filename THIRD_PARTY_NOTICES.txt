@@ -1,0 +1,19 @@
+SILO (c) 2026 helmz.stu, MIT licence. It contains or is built with the following third-party work.
+The full texts named below are in licenses/ in the source, and beside this file in the plugin folder.
+
+1. mpc-vst-plugins wrapper (https://github.com/open-mpc/mpc-vst-plugins, revision 1b8d8b55)
+   wrapper/vst2_wrap.c (with two changes marked "SILO:") and the skin generator tools.
+   MIT licence, Copyright (c) 2026 sd88me. Full text: LICENSE-mpc-vst-plugins.txt.
+
+2. dr_wav and dr_flac (https://github.com/mackron/dr_libs, revision dfbebc36), by David Reid.
+   Sample decoding. Public domain (Unlicense), or MIT No Attribution, at your choice; no notice is required.
+
+3. Titillium Web SemiBold, Copyright (c) 2009-2011 Accademia di Belle Arti di Urbino and students of MA course of Visual design.
+   The screen font: glyphs rendered from it into the plugin. SIL Open Font License 1.1. Full text: LICENSE-TitilliumWeb-OFL.txt.
+
+4. Freeverb comb and all-pass delay lengths (Jezar at Dreampoint), public domain.
+
+5. lowbias32 integer hash (Chris Wellons), public domain.
+
+6. src/sample_screen.h (the MPC Sample page's host interface), from https://github.com/keremimo/sample-plugin-sdk.
+   MIT licence, Copyright (c) 2026 Kerem Kilic (Ellic Studio). Full text: LICENSE-sample-plugin-sdk.txt.

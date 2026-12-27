@@ -1,0 +1,252 @@
+# SILO parameters, one JSON object per line, in VST index order (tab order, then the ones on no tab). Fields:
+# key, name, min, max, default, display, nudge_pct, dynamic_*, momentary, refresh_display.
+{"key": "pos1", "name": "POSITION 1", "min": 0, "max": 1, "default": 0.1, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "pos2", "name": "POSITION 2", "min": 0, "max": 1, "default": 0.3, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "pos3", "name": "POSITION 3", "min": 0, "max": 1, "default": 0.55, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "pos4", "name": "POSITION 4", "min": 0, "max": 1, "default": 0.8, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "size1", "name": "GRAIN SIZE 1", "min": 0, "max": 1, "default": 0.3452, "dynamic_display": true, "fmt": "size", "sound": true}
+{"key": "size2", "name": "GRAIN SIZE 2", "min": 0, "max": 1, "default": 0.3452, "dynamic_display": true, "fmt": "size", "sound": true}
+{"key": "size3", "name": "GRAIN SIZE 3", "min": 0, "max": 1, "default": 0.3452, "dynamic_display": true, "fmt": "size", "sound": true}
+{"key": "size4", "name": "GRAIN SIZE 4", "min": 0, "max": 1, "default": 0.3452, "dynamic_display": true, "fmt": "size", "sound": true}
+{"key": "dens1", "name": "GRAIN DENSITY 1", "min": 0, "max": 1, "default": 0.6, "dynamic_display": true, "fmt": "dens", "sound": true}
+{"key": "dens2", "name": "GRAIN DENSITY 2", "min": 0, "max": 1, "default": 0.6, "dynamic_display": true, "fmt": "dens", "sound": true}
+{"key": "dens3", "name": "GRAIN DENSITY 3", "min": 0, "max": 1, "default": 0.6, "dynamic_display": true, "fmt": "dens", "sound": true}
+{"key": "dens4", "name": "GRAIN DENSITY 4", "min": 0, "max": 1, "default": 0.6, "dynamic_display": true, "fmt": "dens", "sound": true}
+{"key": "pitch1", "name": "PITCH 1", "min": -64, "max": 64, "default": 0, "display": "int", "dynamic_display": true, "fmt": "st_signed", "sound": true}
+{"key": "pitch2", "name": "PITCH 2", "min": -64, "max": 64, "default": 0, "display": "int", "dynamic_display": true, "fmt": "st_signed", "sound": true}
+{"key": "pitch3", "name": "PITCH 3", "min": -64, "max": 64, "default": 0, "display": "int", "dynamic_display": true, "fmt": "st_signed", "sound": true}
+{"key": "pitch4", "name": "PITCH 4", "min": -64, "max": 64, "default": 0, "display": "int", "dynamic_display": true, "fmt": "st_signed", "sound": true}
+{"key": "level1", "name": "LEVEL 1", "min": 0, "max": 1, "default": 0.8, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "level2", "name": "LEVEL 2", "min": 0, "max": 1, "default": 0.6, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "level3", "name": "LEVEL 3", "min": 0, "max": 1, "default": 0.5, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "level4", "name": "LEVEL 4", "min": 0, "max": 1, "default": 0.4, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "sprd1", "name": "POSITION SPREAD 1", "min": 0, "max": 1, "default": 0.1, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "sprd2", "name": "POSITION SPREAD 2", "min": 0, "max": 1, "default": 0.1, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "sprd3", "name": "POSITION SPREAD 3", "min": 0, "max": 1, "default": 0.1, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "sprd4", "name": "POSITION SPREAD 4", "min": 0, "max": 1, "default": 0.1, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "pan1", "name": "PAN 1", "min": 0, "max": 1, "default": 0.3, "dynamic_display": true, "fmt": "pan", "sound": true}
+{"key": "pan2", "name": "PAN 2", "min": 0, "max": 1, "default": 0.7, "dynamic_display": true, "fmt": "pan", "sound": true}
+{"key": "pan3", "name": "PAN 3", "min": 0, "max": 1, "default": 0.15, "dynamic_display": true, "fmt": "pan", "sound": true}
+{"key": "pan4", "name": "PAN 4", "min": 0, "max": 1, "default": 0.85, "dynamic_display": true, "fmt": "pan", "sound": true}
+{"key": "jitt", "name": "GRAIN JITTER", "min": 0, "max": 1, "default": 0.3, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "shape", "name": "GRAIN WINDOW", "min": 0, "max": 1, "default": 0.5, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "rev", "name": "REVERSE PROBABILITY", "min": 0, "max": 1, "default": 0.0, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "vol", "name": "VOLUME", "min": 0, "max": 1, "default": 0.8, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "atk1", "name": "ATTACK 1", "min": 0, "max": 1, "default": 0.15, "dynamic_display": true, "fmt": "env_time", "sound": true}
+{"key": "atk2", "name": "ATTACK 2", "min": 0, "max": 1, "default": 0.15, "dynamic_display": true, "fmt": "env_time", "sound": true}
+{"key": "atk3", "name": "ATTACK 3", "min": 0, "max": 1, "default": 0.15, "dynamic_display": true, "fmt": "env_time", "sound": true}
+{"key": "atk4", "name": "ATTACK 4", "min": 0, "max": 1, "default": 0.15, "dynamic_display": true, "fmt": "env_time", "sound": true}
+{"key": "dec1", "name": "DECAY 1", "min": 0, "max": 1, "default": 0.45, "dynamic_display": true, "fmt": "env_time", "sound": true}
+{"key": "dec2", "name": "DECAY 2", "min": 0, "max": 1, "default": 0.45, "dynamic_display": true, "fmt": "env_time", "sound": true}
+{"key": "dec3", "name": "DECAY 3", "min": 0, "max": 1, "default": 0.45, "dynamic_display": true, "fmt": "env_time", "sound": true}
+{"key": "dec4", "name": "DECAY 4", "min": 0, "max": 1, "default": 0.45, "dynamic_display": true, "fmt": "env_time", "sound": true}
+{"key": "sus1", "name": "SUSTAIN 1", "min": 0, "max": 1, "default": 0.8, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "sus2", "name": "SUSTAIN 2", "min": 0, "max": 1, "default": 0.8, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "sus3", "name": "SUSTAIN 3", "min": 0, "max": 1, "default": 0.8, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "sus4", "name": "SUSTAIN 4", "min": 0, "max": 1, "default": 0.8, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "rel1", "name": "RELEASE 1", "min": 0, "max": 1, "default": 0.45, "dynamic_display": true, "fmt": "rel_time", "sound": true}
+{"key": "rel2", "name": "RELEASE 2", "min": 0, "max": 1, "default": 0.45, "dynamic_display": true, "fmt": "rel_time", "sound": true}
+{"key": "rel3", "name": "RELEASE 3", "min": 0, "max": 1, "default": 0.45, "dynamic_display": true, "fmt": "rel_time", "sound": true}
+{"key": "rel4", "name": "RELEASE 4", "min": 0, "max": 1, "default": 0.45, "dynamic_display": true, "fmt": "rel_time", "sound": true}
+{"key": "gmode1", "name": "GRAIN MODE 1", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["CLOUD", "SCAN", "PULSE"], "sound": true}
+{"key": "gmode2", "name": "GRAIN MODE 2", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["CLOUD", "SCAN", "PULSE"], "sound": true}
+{"key": "gmode3", "name": "GRAIN MODE 3", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["CLOUD", "SCAN", "PULSE"], "sound": true}
+{"key": "gmode4", "name": "GRAIN MODE 4", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["CLOUD", "SCAN", "PULSE"], "sound": true}
+{"key": "gdir1", "name": "GRAIN DIRECTION 1", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["FORWARD", "BACKWARD", "BOTH"], "sound": true}
+{"key": "gdir2", "name": "GRAIN DIRECTION 2", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["FORWARD", "BACKWARD", "BOTH"], "sound": true}
+{"key": "gdir3", "name": "GRAIN DIRECTION 3", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["FORWARD", "BACKWARD", "BOTH"], "sound": true}
+{"key": "gdir4", "name": "GRAIN DIRECTION 4", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["FORWARD", "BACKWARD", "BOTH"], "sound": true}
+{"key": "sspd1", "name": "SCAN SPEED 1", "min": -2, "max": 2, "default": 1, "dynamic_display": true, "fmt": "scan_speed", "sound": true}
+{"key": "sspd2", "name": "SCAN SPEED 2", "min": -2, "max": 2, "default": 1, "dynamic_display": true, "fmt": "scan_speed", "sound": true}
+{"key": "sspd3", "name": "SCAN SPEED 3", "min": -2, "max": 2, "default": 1, "dynamic_display": true, "fmt": "scan_speed", "sound": true}
+{"key": "sspd4", "name": "SCAN SPEED 4", "min": -2, "max": 2, "default": 1, "dynamic_display": true, "fmt": "scan_speed", "sound": true}
+{"key": "tone1", "name": "TONE 1", "min": 0, "max": 1, "default": 0, "display": "int", "dynamic_display": true, "labels": ["OFF", "ON"], "sound": true}
+{"key": "tone2", "name": "TONE 2", "min": 0, "max": 1, "default": 0, "display": "int", "dynamic_display": true, "labels": ["OFF", "ON"], "sound": true}
+{"key": "tone3", "name": "TONE 3", "min": 0, "max": 1, "default": 0, "display": "int", "dynamic_display": true, "labels": ["OFF", "ON"], "sound": true}
+{"key": "tone4", "name": "TONE 4", "min": 0, "max": 1, "default": 0, "display": "int", "dynamic_display": true, "labels": ["OFF", "ON"], "sound": true}
+{"key": "galg1", "name": "GRAIN ALGO 1", "min": 0, "max": 4, "default": 0, "display": "int", "dynamic_display": true, "labels": ["FREE", "STEP", "WALK", "PATTERN", "FOLLOW"], "sound": true}
+{"key": "galg2", "name": "GRAIN ALGO 2", "min": 0, "max": 4, "default": 0, "display": "int", "dynamic_display": true, "labels": ["FREE", "STEP", "WALK", "PATTERN", "FOLLOW"], "sound": true}
+{"key": "galg3", "name": "GRAIN ALGO 3", "min": 0, "max": 4, "default": 0, "display": "int", "dynamic_display": true, "labels": ["FREE", "STEP", "WALK", "PATTERN", "FOLLOW"], "sound": true}
+{"key": "galg4", "name": "GRAIN ALGO 4", "min": 0, "max": 4, "default": 0, "display": "int", "dynamic_display": true, "labels": ["FREE", "STEP", "WALK", "PATTERN", "FOLLOW"], "sound": true}
+{"key": "grate1", "name": "ALGO RATE 1", "min": 0, "max": 1, "default": 0.25, "dynamic_display": true, "sound": true}
+{"key": "grate2", "name": "ALGO RATE 2", "min": 0, "max": 1, "default": 0.25, "dynamic_display": true, "sound": true}
+{"key": "grate3", "name": "ALGO RATE 3", "min": 0, "max": 1, "default": 0.25, "dynamic_display": true, "sound": true}
+{"key": "grate4", "name": "ALGO RATE 4", "min": 0, "max": 1, "default": 0.25, "dynamic_display": true, "sound": true}
+{"key": "gaspd1", "name": "ALGO SPEED 1", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "labels": ["-24.0 st", "+0.0 st", "+24.0 st"], "sound": true}
+{"key": "gaspd2", "name": "ALGO SPEED 2", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "labels": ["-24.0 st", "+0.0 st", "+24.0 st"], "sound": true}
+{"key": "gaspd3", "name": "ALGO SPEED 3", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "labels": ["-24.0 st", "+0.0 st", "+24.0 st"], "sound": true}
+{"key": "gaspd4", "name": "ALGO SPEED 4", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "labels": ["-24.0 st", "+0.0 st", "+24.0 st"], "sound": true}
+{"key": "galen1", "name": "ALGO LENGTH 1", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "sound": true}
+{"key": "galen2", "name": "ALGO LENGTH 2", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "sound": true}
+{"key": "galen3", "name": "ALGO LENGTH 3", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "sound": true}
+{"key": "galen4", "name": "ALGO LENGTH 4", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "sound": true}
+{"key": "gea1", "name": "GRAIN ATTACK 1", "min": 0, "max": 1, "default": 0.2, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "gea2", "name": "GRAIN ATTACK 2", "min": 0, "max": 1, "default": 0.2, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "gea3", "name": "GRAIN ATTACK 3", "min": 0, "max": 1, "default": 0.2, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "gea4", "name": "GRAIN ATTACK 4", "min": 0, "max": 1, "default": 0.2, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "ged1", "name": "GRAIN DECAY 1", "min": 0, "max": 1, "default": 0.2, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "ged2", "name": "GRAIN DECAY 2", "min": 0, "max": 1, "default": 0.2, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "ged3", "name": "GRAIN DECAY 3", "min": 0, "max": 1, "default": 0.2, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "ged4", "name": "GRAIN DECAY 4", "min": 0, "max": 1, "default": 0.2, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "ges1", "name": "GRAIN SUSTAIN 1", "min": 0, "max": 1, "default": 0.7, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "ges2", "name": "GRAIN SUSTAIN 2", "min": 0, "max": 1, "default": 0.7, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "ges3", "name": "GRAIN SUSTAIN 3", "min": 0, "max": 1, "default": 0.7, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "ges4", "name": "GRAIN SUSTAIN 4", "min": 0, "max": 1, "default": 0.7, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "ger1", "name": "GRAIN RELEASE 1", "min": 0, "max": 1, "default": 0.3, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "ger2", "name": "GRAIN RELEASE 2", "min": 0, "max": 1, "default": 0.3, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "ger3", "name": "GRAIN RELEASE 3", "min": 0, "max": 1, "default": 0.3, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "ger4", "name": "GRAIN RELEASE 4", "min": 0, "max": 1, "default": 0.3, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "gemode1", "name": "GRAIN ENV MODE 1", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["WINDOW", "ENV", "SHAPE"], "sound": true}
+{"key": "gemode2", "name": "GRAIN ENV MODE 2", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["WINDOW", "ENV", "SHAPE"], "sound": true}
+{"key": "gemode3", "name": "GRAIN ENV MODE 3", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["WINDOW", "ENV", "SHAPE"], "sound": true}
+{"key": "gemode4", "name": "GRAIN ENV MODE 4", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["WINDOW", "ENV", "SHAPE"], "sound": true}
+{"key": "gecrv1", "name": "GRAIN CURVE 1", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "fmt": "curve", "sound": true}
+{"key": "gecrv2", "name": "GRAIN CURVE 2", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "fmt": "curve", "sound": true}
+{"key": "gecrv3", "name": "GRAIN CURVE 3", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "fmt": "curve", "sound": true}
+{"key": "gecrv4", "name": "GRAIN CURVE 4", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "fmt": "curve", "sound": true}
+{"key": "gsel1", "name": "SHAPE 1", "min": 0, "max": 63, "default": 0, "display": "int", "dynamic_display": true, "labels": ["P01 PLUCK", "P02 SNAP", "P03 HIT", "P04 THUMP", "P05 TICK", "P06 SOFT PLUCK", "P07 LIN DECAY", "P08 LOG DECAY", "P09 SQR DECAY", "P10 TWO STAGE", "P11 BELL", "P12 GATE 50", "P13 GATE 25", "P14 GATE 75", "P15 PUNCH", "P16 PERC TAIL", "S01 SWELL", "S02 SLOW SWELL", "S03 LIN RISE", "S04 REV PLUCK", "S05 REV SNAP", "S06 HANN", "S07 SINE", "S08 NARROW", "S09 WIDE", "S10 TRIANGLE", "S11 EARLY HUMP", "S12 LATE HUMP", "S13 TUKEY 25", "S14 TUKEY 10", "S15 PLATEAU", "S16 BREATH", "M01 DOUBLE", "M02 TRIPLE", "M03 QUAD", "M04 SIX", "M05 EIGHT", "M06 RATCHET DN", "M07 RATCHET UP", "M08 ACCEL", "M09 DECEL", "M10 STRONG WEAK", "M11 FLAM", "M12 SWING", "M13 TRIPLET", "M14 PLUCK x4", "M15 PLUCK x8", "M16 STUTTER", "R01 STEPS UP 4", "R02 STEPS DN 4", "R03 STEPS UP 8", "R04 STEPS DN 8", "R05 STAIRS", "R06 RANDOM A", "R07 RANDOM B", "R08 RANDOM C", "R09 SMOOTH A", "R10 SMOOTH B", "R11 SMOOTH C", "R12 SAW DN x4", "R13 SAW UP x4", "R14 SQUARE x3", "R15 NOISE DECAY", "R16 TREMOLO"], "sound": true}
+{"key": "gsel2", "name": "SHAPE 2", "min": 0, "max": 63, "default": 0, "display": "int", "dynamic_display": true, "labels": ["P01 PLUCK", "P02 SNAP", "P03 HIT", "P04 THUMP", "P05 TICK", "P06 SOFT PLUCK", "P07 LIN DECAY", "P08 LOG DECAY", "P09 SQR DECAY", "P10 TWO STAGE", "P11 BELL", "P12 GATE 50", "P13 GATE 25", "P14 GATE 75", "P15 PUNCH", "P16 PERC TAIL", "S01 SWELL", "S02 SLOW SWELL", "S03 LIN RISE", "S04 REV PLUCK", "S05 REV SNAP", "S06 HANN", "S07 SINE", "S08 NARROW", "S09 WIDE", "S10 TRIANGLE", "S11 EARLY HUMP", "S12 LATE HUMP", "S13 TUKEY 25", "S14 TUKEY 10", "S15 PLATEAU", "S16 BREATH", "M01 DOUBLE", "M02 TRIPLE", "M03 QUAD", "M04 SIX", "M05 EIGHT", "M06 RATCHET DN", "M07 RATCHET UP", "M08 ACCEL", "M09 DECEL", "M10 STRONG WEAK", "M11 FLAM", "M12 SWING", "M13 TRIPLET", "M14 PLUCK x4", "M15 PLUCK x8", "M16 STUTTER", "R01 STEPS UP 4", "R02 STEPS DN 4", "R03 STEPS UP 8", "R04 STEPS DN 8", "R05 STAIRS", "R06 RANDOM A", "R07 RANDOM B", "R08 RANDOM C", "R09 SMOOTH A", "R10 SMOOTH B", "R11 SMOOTH C", "R12 SAW DN x4", "R13 SAW UP x4", "R14 SQUARE x3", "R15 NOISE DECAY", "R16 TREMOLO"], "sound": true}
+{"key": "gsel3", "name": "SHAPE 3", "min": 0, "max": 63, "default": 0, "display": "int", "dynamic_display": true, "labels": ["P01 PLUCK", "P02 SNAP", "P03 HIT", "P04 THUMP", "P05 TICK", "P06 SOFT PLUCK", "P07 LIN DECAY", "P08 LOG DECAY", "P09 SQR DECAY", "P10 TWO STAGE", "P11 BELL", "P12 GATE 50", "P13 GATE 25", "P14 GATE 75", "P15 PUNCH", "P16 PERC TAIL", "S01 SWELL", "S02 SLOW SWELL", "S03 LIN RISE", "S04 REV PLUCK", "S05 REV SNAP", "S06 HANN", "S07 SINE", "S08 NARROW", "S09 WIDE", "S10 TRIANGLE", "S11 EARLY HUMP", "S12 LATE HUMP", "S13 TUKEY 25", "S14 TUKEY 10", "S15 PLATEAU", "S16 BREATH", "M01 DOUBLE", "M02 TRIPLE", "M03 QUAD", "M04 SIX", "M05 EIGHT", "M06 RATCHET DN", "M07 RATCHET UP", "M08 ACCEL", "M09 DECEL", "M10 STRONG WEAK", "M11 FLAM", "M12 SWING", "M13 TRIPLET", "M14 PLUCK x4", "M15 PLUCK x8", "M16 STUTTER", "R01 STEPS UP 4", "R02 STEPS DN 4", "R03 STEPS UP 8", "R04 STEPS DN 8", "R05 STAIRS", "R06 RANDOM A", "R07 RANDOM B", "R08 RANDOM C", "R09 SMOOTH A", "R10 SMOOTH B", "R11 SMOOTH C", "R12 SAW DN x4", "R13 SAW UP x4", "R14 SQUARE x3", "R15 NOISE DECAY", "R16 TREMOLO"], "sound": true}
+{"key": "gsel4", "name": "SHAPE 4", "min": 0, "max": 63, "default": 0, "display": "int", "dynamic_display": true, "labels": ["P01 PLUCK", "P02 SNAP", "P03 HIT", "P04 THUMP", "P05 TICK", "P06 SOFT PLUCK", "P07 LIN DECAY", "P08 LOG DECAY", "P09 SQR DECAY", "P10 TWO STAGE", "P11 BELL", "P12 GATE 50", "P13 GATE 25", "P14 GATE 75", "P15 PUNCH", "P16 PERC TAIL", "S01 SWELL", "S02 SLOW SWELL", "S03 LIN RISE", "S04 REV PLUCK", "S05 REV SNAP", "S06 HANN", "S07 SINE", "S08 NARROW", "S09 WIDE", "S10 TRIANGLE", "S11 EARLY HUMP", "S12 LATE HUMP", "S13 TUKEY 25", "S14 TUKEY 10", "S15 PLATEAU", "S16 BREATH", "M01 DOUBLE", "M02 TRIPLE", "M03 QUAD", "M04 SIX", "M05 EIGHT", "M06 RATCHET DN", "M07 RATCHET UP", "M08 ACCEL", "M09 DECEL", "M10 STRONG WEAK", "M11 FLAM", "M12 SWING", "M13 TRIPLET", "M14 PLUCK x4", "M15 PLUCK x8", "M16 STUTTER", "R01 STEPS UP 4", "R02 STEPS DN 4", "R03 STEPS UP 8", "R04 STEPS DN 8", "R05 STAIRS", "R06 RANDOM A", "R07 RANDOM B", "R08 RANDOM C", "R09 SMOOTH A", "R10 SMOOTH B", "R11 SMOOTH C", "R12 SAW DN x4", "R13 SAW UP x4", "R14 SQUARE x3", "R15 NOISE DECAY", "R16 TREMOLO"], "sound": true}
+{"key": "gmorph1", "name": "SHAPE MORPH 1", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "gmorph2", "name": "SHAPE MORPH 2", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "gmorph3", "name": "SHAPE MORPH 3", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "gmorph4", "name": "SHAPE MORPH 4", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "dtime", "name": "DELAY TIME", "min": 0, "max": 1, "default": 0.5, "dynamic_display": true, "sound": true}
+{"key": "dfb", "name": "DELAY FEEDBACK", "min": 0, "max": 1, "default": 0.35, "dynamic_display": true, "sound": true}
+{"key": "dtone", "name": "DELAY TONE", "min": 0, "max": 1, "default": 0.6, "dynamic_display": true, "sound": true}
+{"key": "dmix", "name": "DELAY MIX", "min": 0, "max": 1, "default": 0.0, "dynamic_display": true, "sound": true}
+{"key": "dsync", "name": "DELAY SYNC", "min": 0, "max": 1, "default": 0, "display": "int", "dynamic_display": true, "labels": ["FREE", "TEMPO"], "sound": true}
+{"key": "dmode", "name": "DELAY MODE", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["PING-PONG", "STEREO", "MONO"], "sound": true}
+{"key": "dmod", "name": "DELAY MODULATION", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "sound": true}
+{"key": "dlow", "name": "DELAY LOW CUT", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "sound": true}
+{"key": "vtype", "name": "REVERB TYPE", "min": 0, "max": 4, "default": 0, "display": "int", "dynamic_display": true, "labels": ["CLASSIC", "ROOM", "HALL", "PLATE", "SHIMMER"], "sound": true}
+{"key": "vsize", "name": "REVERB SIZE", "min": 0, "max": 1, "default": 0.6, "dynamic_display": true, "sound": true}
+{"key": "vdamp", "name": "REVERB DAMPING", "min": 0, "max": 1, "default": 0.4, "dynamic_display": true, "sound": true}
+{"key": "vmix", "name": "REVERB MIX", "min": 0, "max": 1, "default": 0.15, "dynamic_display": true, "sound": true}
+{"key": "vpre", "name": "REVERB PRE-DELAY", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "sound": true}
+{"key": "vlow", "name": "REVERB LOW CUT", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "sound": true}
+{"key": "vmod", "name": "REVERB MODULATION", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "sound": true}
+{"key": "vfrz", "name": "REVERB FREEZE", "min": 0, "max": 1, "default": 0, "display": "int", "dynamic_display": true, "labels": ["OFF", "ON"], "sound": true}
+{"key": "fmodel", "name": "FILTER MODEL", "min": 0, "max": 4, "default": 0, "display": "int", "dynamic_display": true, "labels": ["SVF", "LADDER", "COMB", "VOWEL", "NOTCH"], "sound": true}
+{"key": "cut", "name": "FILTER CUTOFF", "min": 0, "max": 1, "default": 1.0, "dynamic_display": true, "sound": true}
+{"key": "res", "name": "FILTER RESONANCE", "min": 0, "max": 1, "default": 0.15, "dynamic_display": true, "sound": true}
+{"key": "ftype", "name": "FILTER TYPE", "min": 0, "max": 1, "default": 0.0, "dynamic_display": true, "sound": true}
+{"key": "drive", "name": "FILTER DRIVE", "min": 0, "max": 1, "default": 0.0, "dynamic_display": true, "sound": true}
+{"key": "fkey", "name": "FILTER KEY TRACK", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "sound": true}
+{"key": "gfd1", "name": "GROUP DRIVE 1", "min": 0, "max": 1, "default": 0.0, "dynamic_display": true, "sound": true}
+{"key": "gfd2", "name": "GROUP DRIVE 2", "min": 0, "max": 1, "default": 0.0, "dynamic_display": true, "sound": true}
+{"key": "gfd3", "name": "GROUP DRIVE 3", "min": 0, "max": 1, "default": 0.0, "dynamic_display": true, "sound": true}
+{"key": "gfd4", "name": "GROUP DRIVE 4", "min": 0, "max": 1, "default": 0.0, "dynamic_display": true, "sound": true}
+{"key": "gfk1", "name": "GROUP KEY TRACK 1", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "sound": true}
+{"key": "gfk2", "name": "GROUP KEY TRACK 2", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "sound": true}
+{"key": "gfk3", "name": "GROUP KEY TRACK 3", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "sound": true}
+{"key": "gfk4", "name": "GROUP KEY TRACK 4", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "sound": true}
+{"key": "gfm1", "name": "GROUP FILTER 1", "min": 0, "max": 5, "default": 0, "display": "int", "dynamic_display": true, "labels": ["OFF", "SVF", "LADDER", "COMB", "VOWEL", "NOTCH"], "sound": true}
+{"key": "gfm2", "name": "GROUP FILTER 2", "min": 0, "max": 5, "default": 0, "display": "int", "dynamic_display": true, "labels": ["OFF", "SVF", "LADDER", "COMB", "VOWEL", "NOTCH"], "sound": true}
+{"key": "gfm3", "name": "GROUP FILTER 3", "min": 0, "max": 5, "default": 0, "display": "int", "dynamic_display": true, "labels": ["OFF", "SVF", "LADDER", "COMB", "VOWEL", "NOTCH"], "sound": true}
+{"key": "gfm4", "name": "GROUP FILTER 4", "min": 0, "max": 5, "default": 0, "display": "int", "dynamic_display": true, "labels": ["OFF", "SVF", "LADDER", "COMB", "VOWEL", "NOTCH"], "sound": true}
+{"key": "gfc1", "name": "GROUP CUTOFF 1", "min": 0, "max": 1, "default": 0.7, "dynamic_display": true, "sound": true}
+{"key": "gfc2", "name": "GROUP CUTOFF 2", "min": 0, "max": 1, "default": 0.7, "dynamic_display": true, "sound": true}
+{"key": "gfc3", "name": "GROUP CUTOFF 3", "min": 0, "max": 1, "default": 0.7, "dynamic_display": true, "sound": true}
+{"key": "gfc4", "name": "GROUP CUTOFF 4", "min": 0, "max": 1, "default": 0.7, "dynamic_display": true, "sound": true}
+{"key": "gfr1", "name": "GROUP RESONANCE 1", "min": 0, "max": 1, "default": 0.3, "dynamic_display": true, "sound": true}
+{"key": "gfr2", "name": "GROUP RESONANCE 2", "min": 0, "max": 1, "default": 0.3, "dynamic_display": true, "sound": true}
+{"key": "gfr3", "name": "GROUP RESONANCE 3", "min": 0, "max": 1, "default": 0.3, "dynamic_display": true, "sound": true}
+{"key": "gfr4", "name": "GROUP RESONANCE 4", "min": 0, "max": 1, "default": 0.3, "dynamic_display": true, "sound": true}
+{"key": "gft1", "name": "GROUP TYPE 1", "min": 0, "max": 1, "default": 0.0, "dynamic_display": true, "sound": true}
+{"key": "gft2", "name": "GROUP TYPE 2", "min": 0, "max": 1, "default": 0.0, "dynamic_display": true, "sound": true}
+{"key": "gft3", "name": "GROUP TYPE 3", "min": 0, "max": 1, "default": 0.0, "dynamic_display": true, "sound": true}
+{"key": "gft4", "name": "GROUP TYPE 4", "min": 0, "max": 1, "default": 0.0, "dynamic_display": true, "sound": true}
+{"key": "mk1", "name": "MOTION 1", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "mk2", "name": "MOTION 2", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "mk3", "name": "MOTION 3", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "mk4", "name": "MOTION 4", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "mk5", "name": "MOTION 5", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "mk6", "name": "MOTION 6", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "mk7", "name": "MOTION 7", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "mk8", "name": "MOTION 8", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "wav1", "name": "SAMPLE 1", "min": 0, "max": 1, "default": 0, "dynamic_display": true}
+{"key": "wav2", "name": "SAMPLE 2", "min": 0, "max": 1, "default": 0, "dynamic_display": true}
+{"key": "wav3", "name": "SAMPLE 3", "min": 0, "max": 1, "default": 0, "dynamic_display": true}
+{"key": "wav4", "name": "SAMPLE 4", "min": 0, "max": 1, "default": 0, "dynamic_display": true}
+{"key": "mute1", "name": "MUTE LAYER 1", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "fmt": "mute"}
+{"key": "mute2", "name": "MUTE LAYER 2", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "fmt": "mute"}
+{"key": "mute3", "name": "MUTE LAYER 3", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "fmt": "mute"}
+{"key": "mute4", "name": "MUTE LAYER 4", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "fmt": "mute"}
+{"key": "preset", "name": "FACTORY PRESET", "min": 0, "max": 255, "default": 0, "display": "int", "nudge_pct": 10, "dynamic_display": true}
+{"key": "user", "name": "USER PRESET", "min": 1, "max": 999, "default": 1, "display": "int", "nudge_pct": 10, "dynamic_display": true}
+{"key": "bend", "name": "PITCH BEND RANGE", "min": 1, "max": 24, "default": 2, "display": "int", "dynamic_display": true, "fmt": "st"}
+{"key": "width", "name": "STEREO WIDTH", "min": 0, "max": 1, "default": 0.8, "dynamic_display": true, "fmt": "pct", "sound": true}
+{"key": "gasteps", "name": "ALGO STEPS", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["FREE", "OCTAVES", "OCT + 5THS"], "sound": true}
+{"key": "gxf", "name": "GRAIN XFADE", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "fmt": "gxf", "sound": true}
+{"key": "sxf", "name": "SAMPLE XFADE", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "fmt": "sxf", "sound": true}
+{"key": "diag", "name": "DIAGNOSTIC LOG", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "labels": ["OFF", "ON"]}
+{"key": "panel", "name": "BOTTOM PANEL", "min": 0, "max": 2, "default": 1, "display": "int", "dynamic_display": true, "labels": ["OFF", "AUTO", "ALWAYS"]}
+{"key": "save", "name": "SAVE", "min": 0, "max": 1, "default": 0, "momentary": true, "dynamic_display": true}
+{"key": "envl", "name": "LAYER", "min": 1, "max": 4, "default": 1, "display": "int", "dynamic_display": true, "labels": ["LAYER 1", "LAYER 2", "LAYER 3", "LAYER 4"]}
+{"key": "atk", "name": "ATTACK", "min": 0, "max": 1, "default": 0.15, "dynamic_display": true, "fmt": "env_time"}
+{"key": "dec", "name": "DECAY", "min": 0, "max": 1, "default": 0.45, "dynamic_display": true, "fmt": "env_time"}
+{"key": "sus", "name": "SUSTAIN", "min": 0, "max": 1, "default": 0.8, "dynamic_display": true, "fmt": "pct"}
+{"key": "rel", "name": "RELEASE", "min": 0, "max": 1, "default": 0.45, "dynamic_display": true, "fmt": "rel_time"}
+{"key": "msrc1", "name": "SOURCE 1", "min": 0, "max": 10, "default": 0, "display": "int", "dynamic_display": true, "labels": ["NONE", "LFO 1", "LFO 2", "ENV 1", "ENV 2", "VELOCITY", "KEY", "MOD WHEEL", "PRESSURE", "PITCH BEND", "RANDOM"], "sound": true}
+{"key": "msrc2", "name": "SOURCE 2", "min": 0, "max": 10, "default": 0, "display": "int", "dynamic_display": true, "labels": ["NONE", "LFO 1", "LFO 2", "ENV 1", "ENV 2", "VELOCITY", "KEY", "MOD WHEEL", "PRESSURE", "PITCH BEND", "RANDOM"], "sound": true}
+{"key": "msrc3", "name": "SOURCE 3", "min": 0, "max": 10, "default": 0, "display": "int", "dynamic_display": true, "labels": ["NONE", "LFO 1", "LFO 2", "ENV 1", "ENV 2", "VELOCITY", "KEY", "MOD WHEEL", "PRESSURE", "PITCH BEND", "RANDOM"], "sound": true}
+{"key": "msrc4", "name": "SOURCE 4", "min": 0, "max": 10, "default": 0, "display": "int", "dynamic_display": true, "labels": ["NONE", "LFO 1", "LFO 2", "ENV 1", "ENV 2", "VELOCITY", "KEY", "MOD WHEEL", "PRESSURE", "PITCH BEND", "RANDOM"], "sound": true}
+{"key": "msrc5", "name": "SOURCE 5", "min": 0, "max": 10, "default": 0, "display": "int", "dynamic_display": true, "labels": ["NONE", "LFO 1", "LFO 2", "ENV 1", "ENV 2", "VELOCITY", "KEY", "MOD WHEEL", "PRESSURE", "PITCH BEND", "RANDOM"], "sound": true}
+{"key": "msrc6", "name": "SOURCE 6", "min": 0, "max": 10, "default": 0, "display": "int", "dynamic_display": true, "labels": ["NONE", "LFO 1", "LFO 2", "ENV 1", "ENV 2", "VELOCITY", "KEY", "MOD WHEEL", "PRESSURE", "PITCH BEND", "RANDOM"], "sound": true}
+{"key": "msrc7", "name": "SOURCE 7", "min": 0, "max": 10, "default": 0, "display": "int", "dynamic_display": true, "labels": ["NONE", "LFO 1", "LFO 2", "ENV 1", "ENV 2", "VELOCITY", "KEY", "MOD WHEEL", "PRESSURE", "PITCH BEND", "RANDOM"], "sound": true}
+{"key": "msrc8", "name": "SOURCE 8", "min": 0, "max": 10, "default": 0, "display": "int", "dynamic_display": true, "labels": ["NONE", "LFO 1", "LFO 2", "ENV 1", "ENV 2", "VELOCITY", "KEY", "MOD WHEEL", "PRESSURE", "PITCH BEND", "RANDOM"], "sound": true}
+{"key": "mdst1", "name": "DESTINATION 1", "min": 0, "max": 59, "default": 0, "display": "int", "dynamic_display": true, "labels": ["NONE", "POS 1", "POS 2", "POS 3", "POS 4", "POS ALL", "SIZE 1", "SIZE 2", "SIZE 3", "SIZE 4", "SIZE ALL", "DENS 1", "DENS 2", "DENS 3", "DENS 4", "DENS ALL", "SPRD 1", "SPRD 2", "SPRD 3", "SPRD 4", "SPRD ALL", "PITCH 1", "PITCH 2", "PITCH 3", "PITCH 4", "PITCH ALL", "LEVEL 1", "LEVEL 2", "LEVEL 3", "LEVEL 4", "LEVEL ALL", "PAN 1", "PAN 2", "PAN 3", "PAN 4", "PAN ALL", "CUTOFF", "RESO", "DRIVE", "JITTER", "REVERSE", "DLY MIX", "DLY FDBK", "VERB MIX", "LFO1 RATE", "LFO2 RATE", "SCAN SPD", "GCUT ALL", "GRES ALL", "GDRV ALL", "FREEZE", "MORPH 1", "MORPH 2", "MORPH 3", "MORPH 4", "MORPH ALL", "GCUT 1", "GCUT 2", "GCUT 3", "GCUT 4"], "sound": true}
+{"key": "mdst2", "name": "DESTINATION 2", "min": 0, "max": 59, "default": 0, "display": "int", "dynamic_display": true, "labels": ["NONE", "POS 1", "POS 2", "POS 3", "POS 4", "POS ALL", "SIZE 1", "SIZE 2", "SIZE 3", "SIZE 4", "SIZE ALL", "DENS 1", "DENS 2", "DENS 3", "DENS 4", "DENS ALL", "SPRD 1", "SPRD 2", "SPRD 3", "SPRD 4", "SPRD ALL", "PITCH 1", "PITCH 2", "PITCH 3", "PITCH 4", "PITCH ALL", "LEVEL 1", "LEVEL 2", "LEVEL 3", "LEVEL 4", "LEVEL ALL", "PAN 1", "PAN 2", "PAN 3", "PAN 4", "PAN ALL", "CUTOFF", "RESO", "DRIVE", "JITTER", "REVERSE", "DLY MIX", "DLY FDBK", "VERB MIX", "LFO1 RATE", "LFO2 RATE", "SCAN SPD", "GCUT ALL", "GRES ALL", "GDRV ALL", "FREEZE", "MORPH 1", "MORPH 2", "MORPH 3", "MORPH 4", "MORPH ALL", "GCUT 1", "GCUT 2", "GCUT 3", "GCUT 4"], "sound": true}
+{"key": "mdst3", "name": "DESTINATION 3", "min": 0, "max": 59, "default": 0, "display": "int", "dynamic_display": true, "labels": ["NONE", "POS 1", "POS 2", "POS 3", "POS 4", "POS ALL", "SIZE 1", "SIZE 2", "SIZE 3", "SIZE 4", "SIZE ALL", "DENS 1", "DENS 2", "DENS 3", "DENS 4", "DENS ALL", "SPRD 1", "SPRD 2", "SPRD 3", "SPRD 4", "SPRD ALL", "PITCH 1", "PITCH 2", "PITCH 3", "PITCH 4", "PITCH ALL", "LEVEL 1", "LEVEL 2", "LEVEL 3", "LEVEL 4", "LEVEL ALL", "PAN 1", "PAN 2", "PAN 3", "PAN 4", "PAN ALL", "CUTOFF", "RESO", "DRIVE", "JITTER", "REVERSE", "DLY MIX", "DLY FDBK", "VERB MIX", "LFO1 RATE", "LFO2 RATE", "SCAN SPD", "GCUT ALL", "GRES ALL", "GDRV ALL", "FREEZE", "MORPH 1", "MORPH 2", "MORPH 3", "MORPH 4", "MORPH ALL", "GCUT 1", "GCUT 2", "GCUT 3", "GCUT 4"], "sound": true}
+{"key": "mdst4", "name": "DESTINATION 4", "min": 0, "max": 59, "default": 0, "display": "int", "dynamic_display": true, "labels": ["NONE", "POS 1", "POS 2", "POS 3", "POS 4", "POS ALL", "SIZE 1", "SIZE 2", "SIZE 3", "SIZE 4", "SIZE ALL", "DENS 1", "DENS 2", "DENS 3", "DENS 4", "DENS ALL", "SPRD 1", "SPRD 2", "SPRD 3", "SPRD 4", "SPRD ALL", "PITCH 1", "PITCH 2", "PITCH 3", "PITCH 4", "PITCH ALL", "LEVEL 1", "LEVEL 2", "LEVEL 3", "LEVEL 4", "LEVEL ALL", "PAN 1", "PAN 2", "PAN 3", "PAN 4", "PAN ALL", "CUTOFF", "RESO", "DRIVE", "JITTER", "REVERSE", "DLY MIX", "DLY FDBK", "VERB MIX", "LFO1 RATE", "LFO2 RATE", "SCAN SPD", "GCUT ALL", "GRES ALL", "GDRV ALL", "FREEZE", "MORPH 1", "MORPH 2", "MORPH 3", "MORPH 4", "MORPH ALL", "GCUT 1", "GCUT 2", "GCUT 3", "GCUT 4"], "sound": true}
+{"key": "mdst5", "name": "DESTINATION 5", "min": 0, "max": 59, "default": 0, "display": "int", "dynamic_display": true, "labels": ["NONE", "POS 1", "POS 2", "POS 3", "POS 4", "POS ALL", "SIZE 1", "SIZE 2", "SIZE 3", "SIZE 4", "SIZE ALL", "DENS 1", "DENS 2", "DENS 3", "DENS 4", "DENS ALL", "SPRD 1", "SPRD 2", "SPRD 3", "SPRD 4", "SPRD ALL", "PITCH 1", "PITCH 2", "PITCH 3", "PITCH 4", "PITCH ALL", "LEVEL 1", "LEVEL 2", "LEVEL 3", "LEVEL 4", "LEVEL ALL", "PAN 1", "PAN 2", "PAN 3", "PAN 4", "PAN ALL", "CUTOFF", "RESO", "DRIVE", "JITTER", "REVERSE", "DLY MIX", "DLY FDBK", "VERB MIX", "LFO1 RATE", "LFO2 RATE", "SCAN SPD", "GCUT ALL", "GRES ALL", "GDRV ALL", "FREEZE", "MORPH 1", "MORPH 2", "MORPH 3", "MORPH 4", "MORPH ALL", "GCUT 1", "GCUT 2", "GCUT 3", "GCUT 4"], "sound": true}
+{"key": "mdst6", "name": "DESTINATION 6", "min": 0, "max": 59, "default": 0, "display": "int", "dynamic_display": true, "labels": ["NONE", "POS 1", "POS 2", "POS 3", "POS 4", "POS ALL", "SIZE 1", "SIZE 2", "SIZE 3", "SIZE 4", "SIZE ALL", "DENS 1", "DENS 2", "DENS 3", "DENS 4", "DENS ALL", "SPRD 1", "SPRD 2", "SPRD 3", "SPRD 4", "SPRD ALL", "PITCH 1", "PITCH 2", "PITCH 3", "PITCH 4", "PITCH ALL", "LEVEL 1", "LEVEL 2", "LEVEL 3", "LEVEL 4", "LEVEL ALL", "PAN 1", "PAN 2", "PAN 3", "PAN 4", "PAN ALL", "CUTOFF", "RESO", "DRIVE", "JITTER", "REVERSE", "DLY MIX", "DLY FDBK", "VERB MIX", "LFO1 RATE", "LFO2 RATE", "SCAN SPD", "GCUT ALL", "GRES ALL", "GDRV ALL", "FREEZE", "MORPH 1", "MORPH 2", "MORPH 3", "MORPH 4", "MORPH ALL", "GCUT 1", "GCUT 2", "GCUT 3", "GCUT 4"], "sound": true}
+{"key": "mdst7", "name": "DESTINATION 7", "min": 0, "max": 59, "default": 0, "display": "int", "dynamic_display": true, "labels": ["NONE", "POS 1", "POS 2", "POS 3", "POS 4", "POS ALL", "SIZE 1", "SIZE 2", "SIZE 3", "SIZE 4", "SIZE ALL", "DENS 1", "DENS 2", "DENS 3", "DENS 4", "DENS ALL", "SPRD 1", "SPRD 2", "SPRD 3", "SPRD 4", "SPRD ALL", "PITCH 1", "PITCH 2", "PITCH 3", "PITCH 4", "PITCH ALL", "LEVEL 1", "LEVEL 2", "LEVEL 3", "LEVEL 4", "LEVEL ALL", "PAN 1", "PAN 2", "PAN 3", "PAN 4", "PAN ALL", "CUTOFF", "RESO", "DRIVE", "JITTER", "REVERSE", "DLY MIX", "DLY FDBK", "VERB MIX", "LFO1 RATE", "LFO2 RATE", "SCAN SPD", "GCUT ALL", "GRES ALL", "GDRV ALL", "FREEZE", "MORPH 1", "MORPH 2", "MORPH 3", "MORPH 4", "MORPH ALL", "GCUT 1", "GCUT 2", "GCUT 3", "GCUT 4"], "sound": true}
+{"key": "mdst8", "name": "DESTINATION 8", "min": 0, "max": 59, "default": 0, "display": "int", "dynamic_display": true, "labels": ["NONE", "POS 1", "POS 2", "POS 3", "POS 4", "POS ALL", "SIZE 1", "SIZE 2", "SIZE 3", "SIZE 4", "SIZE ALL", "DENS 1", "DENS 2", "DENS 3", "DENS 4", "DENS ALL", "SPRD 1", "SPRD 2", "SPRD 3", "SPRD 4", "SPRD ALL", "PITCH 1", "PITCH 2", "PITCH 3", "PITCH 4", "PITCH ALL", "LEVEL 1", "LEVEL 2", "LEVEL 3", "LEVEL 4", "LEVEL ALL", "PAN 1", "PAN 2", "PAN 3", "PAN 4", "PAN ALL", "CUTOFF", "RESO", "DRIVE", "JITTER", "REVERSE", "DLY MIX", "DLY FDBK", "VERB MIX", "LFO1 RATE", "LFO2 RATE", "SCAN SPD", "GCUT ALL", "GRES ALL", "GDRV ALL", "FREEZE", "MORPH 1", "MORPH 2", "MORPH 3", "MORPH 4", "MORPH ALL", "GCUT 1", "GCUT 2", "GCUT 3", "GCUT 4"], "sound": true}
+{"key": "mamt1", "name": "AMOUNT 1", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "sound": true, "fmt": "spct"}
+{"key": "mamt2", "name": "AMOUNT 2", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "sound": true, "fmt": "spct"}
+{"key": "mamt3", "name": "AMOUNT 3", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "sound": true, "fmt": "spct"}
+{"key": "mamt4", "name": "AMOUNT 4", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "sound": true, "fmt": "spct"}
+{"key": "mamt5", "name": "AMOUNT 5", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "sound": true, "fmt": "spct"}
+{"key": "mamt6", "name": "AMOUNT 6", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "sound": true, "fmt": "spct"}
+{"key": "mamt7", "name": "AMOUNT 7", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "sound": true, "fmt": "spct"}
+{"key": "mamt8", "name": "AMOUNT 8", "min": -1, "max": 1, "default": 0, "dynamic_display": true, "sound": true, "fmt": "spct"}
+{"key": "l1rate", "name": "LFO 1 RATE", "min": 0, "max": 1, "default": 0.5, "dynamic_display": true, "sound": true, "fmt": "lfo_rate"}
+{"key": "l1shape", "name": "LFO 1 SHAPE", "min": 0, "max": 8, "default": 0, "display": "int", "dynamic_display": true, "sound": true, "labels": ["SINE", "TRIANGLE", "SAW UP", "SAW DOWN", "SQUARE", "S&H", "SMOOTH", "DRIFT", "COIN"]}
+{"key": "l1off", "name": "LFO 1 LAYER OFFSET", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "sound": true, "fmt": "deg"}
+{"key": "l1sync", "name": "LFO 1 MODE", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["FREE", "TEMPO", "LOCK"], "sound": true}
+{"key": "l1rst", "name": "LFO 1 RESTART", "min": 0, "max": 1, "default": 1, "display": "int", "dynamic_display": true, "labels": ["OFF", "ON"], "sound": true}
+{"key": "l2rate", "name": "LFO 2 RATE", "min": 0, "max": 1, "default": 0.5, "dynamic_display": true, "sound": true, "fmt": "lfo_rate"}
+{"key": "l2shape", "name": "LFO 2 SHAPE", "min": 0, "max": 8, "default": 0, "display": "int", "dynamic_display": true, "sound": true, "labels": ["SINE", "TRIANGLE", "SAW UP", "SAW DOWN", "SQUARE", "S&H", "SMOOTH", "DRIFT", "COIN"]}
+{"key": "l2off", "name": "LFO 2 LAYER OFFSET", "min": 0, "max": 1, "default": 0, "dynamic_display": true, "sound": true, "fmt": "deg"}
+{"key": "l2sync", "name": "LFO 2 MODE", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["FREE", "TEMPO", "LOCK"], "sound": true}
+{"key": "l2rst", "name": "LFO 2 RESTART", "min": 0, "max": 1, "default": 1, "display": "int", "dynamic_display": true, "labels": ["OFF", "ON"], "sound": true}
+{"key": "e1a", "name": "ENV 1 ATTACK", "min": 0, "max": 1, "default": 0.45, "dynamic_display": true, "sound": true, "fmt": "env_time"}
+{"key": "e1d", "name": "ENV 1 DECAY", "min": 0, "max": 1, "default": 0.55, "dynamic_display": true, "sound": true, "fmt": "env_time"}
+{"key": "e1s", "name": "ENV 1 SUSTAIN", "min": 0, "max": 1, "default": 0.5, "dynamic_display": true, "sound": true, "fmt": "pct"}
+{"key": "e1r", "name": "ENV 1 RELEASE", "min": 0, "max": 1, "default": 0.45, "dynamic_display": true, "sound": true, "fmt": "rel_time"}
+{"key": "e2a", "name": "ENV 2 ATTACK", "min": 0, "max": 1, "default": 0.45, "dynamic_display": true, "sound": true, "fmt": "env_time"}
+{"key": "e2d", "name": "ENV 2 DECAY", "min": 0, "max": 1, "default": 0.55, "dynamic_display": true, "sound": true, "fmt": "env_time"}
+{"key": "e2s", "name": "ENV 2 SUSTAIN", "min": 0, "max": 1, "default": 0.5, "dynamic_display": true, "sound": true, "fmt": "pct"}
+{"key": "e2r", "name": "ENV 2 RELEASE", "min": 0, "max": 1, "default": 0.45, "dynamic_display": true, "sound": true, "fmt": "rel_time"}
+{"key": "mview", "name": "MOTION VIEW", "min": 0, "max": 3, "default": 0, "display": "int", "dynamic_display": true, "refresh_display": true, "labels": ["ROUTING", "LFO", "ENV", "MAPS"]}
+{"key": "l1rnd", "name": "LFO 1 RANDOM", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["SAME", "LAYERS", "NOTES"], "sound": true}
+{"key": "l2rnd", "name": "LFO 2 RANDOM", "min": 0, "max": 2, "default": 0, "display": "int", "dynamic_display": true, "labels": ["SAME", "LAYERS", "NOTES"], "sound": true}
+{"key": "pc1", "name": "PANEL 1", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "pc2", "name": "PANEL 2", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "pc3", "name": "PANEL 3", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "pc4", "name": "PANEL 4", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "pc5", "name": "PANEL 5", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "pc6", "name": "PANEL 6", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "pc7", "name": "PANEL 7", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "pc8", "name": "PANEL 8", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "pc9", "name": "PANEL 9", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "pc10", "name": "PANEL 10", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "pc11", "name": "PANEL 11", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "pc12", "name": "PANEL 12", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "pc13", "name": "PANEL 13", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "pc14", "name": "PANEL 14", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "pc15", "name": "PANEL 15", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}
+{"key": "pc16", "name": "PANEL 16", "min": 0, "max": 1, "default": 0, "dynamic_name": true, "dynamic_display": true}

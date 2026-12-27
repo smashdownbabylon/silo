@@ -1,0 +1,22 @@
+{
+  "name": "SILO",
+  "vendor": "helmz.stu",
+  "uid": "SiLo",
+  "version": 1,
+  "so": "silo.so",
+  "params": "params.json",
+  "layout": "layout.conf",
+  "cc": false,
+  "nrpn": false,
+  "defines": {
+    "SAMPLE_ACCURATE": 1,
+    "PARAM_TEXT_MAX": 48,
+    "HAS_LFO_BPM": 1,
+    "HAS_SONG_POS": 1,
+    "STATE_MAX": 32768
+  },
+  "programs": {
+    "param": "preset"
+  },
+  "skin_post": "tools/skin_post.py"
+}
